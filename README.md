@@ -395,7 +395,7 @@ This action does not support Windows.
 1. If there are lint failures, try
 1. Create a [Pull Request](https://github.com/mxcl/xcodebuild/compare)
 
-[automated-list]: https://flatgithub.com/mxcl/.github/?filename=versions.json
+[automated-list]: https://flatdata.app/github.com/mxcl/.github/versions.json
 [cloud-signing]: https://developer.apple.com/videos/play/wwdc2021/10204/
 [create-api-key]: https://appstoreconnect.apple.com/access/api
 [create-api-key-instructions]: https://developer.apple.com/documentation/appstoreconnectapi/creating_api_keys_for_app_store_connect_api
